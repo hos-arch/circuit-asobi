@@ -1,0 +1,11 @@
+{
+  "id": "circuit-asobi",
+  "title": "サーキット あそび",
+  "desc": "遊具に合う動きを画面で確かめてから、本物の遊具へ。",
+  "url": "https://circuit-asobi.vbw.workers.dev/",
+  "order": [10],
+  "icon": "circuit",
+  "thumb": "",
+  "group": "main",
+  "hidden": false
+}
